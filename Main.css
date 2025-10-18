@@ -1,0 +1,58 @@
+body {
+  background-color: black;
+  color: #F8FAFC;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+.navbar{
+    background-color:rgba(0, 0, 0, 0) !important;
+   
+    
+}
+
+.nav-link{
+ color: #ffffff !important;
+ font-family: "inter", sans-serif !important;
+}
+
+#mainDiv{
+    display: flex;
+    margin: 0;
+    padding:0;
+    width: 100vw;
+    height: 100vh;
+ 
+}
+
+#headerDiv{
+    display: flex;
+    flex-direction: row;
+   
+    height: 60vh;
+    width: 100vw;
+}
+#headerDiv #headerText{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+    
+
+}
+#headerH1{
+   
+  font-family: "Sora", sans-serif;
+  font-weight: 800;
+  color: #F8FAFC;
+  font-size: 4.5vw;
+  padding-left: 50px;
+}
+.form{
+display: flex;
+border: 5px solid purple;
+height: auto;
+width: auto;
+
+}
